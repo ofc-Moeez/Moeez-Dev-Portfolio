@@ -31,12 +31,12 @@ const Career = () => {
             <div className="career-info-in">
               <div className="career-role">
                 <h4>Freelance Web Developer</h4>
-                <h5>PhantomDev (Personal Brand)</h5>
+                <h5>NADev (Personal Brand)</h5>
               </div>
               <h3>2025</h3>
             </div>
             <p>
-              Launched "PhantomDev" to provide professional web solutions. Currently 
+              Launched "NADev" to provide professional web solutions. Currently 
               developing a high-performance E-commerce platform using ASP.NET Core MVC 
               for local clients, integrating secure payment gateways and optimized 
               product management systems.

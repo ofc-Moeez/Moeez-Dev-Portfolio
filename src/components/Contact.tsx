@@ -11,7 +11,7 @@ const Contact = () => {
             <h4>Email</h4>
             <p>
               <a href="mailto:rajeshchittyal21@gmail.com" data-cursor="disable">
-                moeeziqbal797@gmail.com
+                nawabaj1234@gmail.com
               </a>
             </p>
             <h4>Education</h4>
@@ -54,7 +54,7 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Moeez Iqbal</span>
+              Designed and Developed <br /> by <span>NA</span>
             </h2>
             <h5>
               <MdCopyright /> 2025
